@@ -1,0 +1,18 @@
+
+{
+  "name": "Math Sprint — Daily Brain Gym",
+  "short_name": "Math Sprint",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111027",
+  "theme_color": "#17152f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
